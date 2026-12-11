@@ -1,0 +1,7 @@
+Double-click "HPi ACH Analyst.bat"
+
+Or in PowerShell:
+
+cd C:\Projects\ACH
+.\.venv\Scripts\Activate.ps1
+python main.py
